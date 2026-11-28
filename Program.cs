@@ -147,3 +147,18 @@ Console.WriteLine();
 Console.WriteLine($"Ваш рост: {height}");
 Console.WriteLine($"Ваш вес: {weight}");
 Console.WriteLine($"Ваше ИМТ: {imt:F2}");
+
+
+
+Console.WriteLine();
+Console.WriteLine("Задание 2. Разбор ФИО через char");
+
+Console.Write("Введите фамилию: ");
+string lastName = Console.ReadLine();
+
+Console.Write("Введите имя: ");
+string firstName = Console.ReadLine();
+
+char a = firstName[0];
+
+Console.WriteLine($"{lastName} {a}.");
