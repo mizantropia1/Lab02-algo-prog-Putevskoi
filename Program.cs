@@ -162,3 +162,19 @@ string firstName = Console.ReadLine();
 char a = firstName[0];
 
 Console.WriteLine($"{lastName} {a}.");
+
+
+
+Console.WriteLine();
+Console.WriteLine("Задание 3. TryParse на трёх типах");
+Console.Write("Введите целое число: ");
+int.TryParse(Console.ReadLine(), out int i);
+Console.WriteLine($"Целое число: {i}");
+
+Console.Write("Введите дробное число: ");
+double.TryParse(Console.ReadLine(), out double d);
+Console.WriteLine($"Дробное число: {d}");
+
+Console.Write("Введите дату (дд.мм.гггг): ");
+DateTime.TryParse(Console.ReadLine(), out DateTime dt);
+Console.WriteLine($"Дата: {dt:dd.MM.yyyy}");
