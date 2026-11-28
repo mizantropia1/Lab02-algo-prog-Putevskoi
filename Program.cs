@@ -53,3 +53,16 @@ var gpa = 4.75;                     // компилятор вывел double
 var fullName = "Смирнова А.С.";     // компилятор вывел string
 
 Console.WriteLine($"{fullName}, возраст {studentAge}, средний балл {gpa}");
+
+
+
+Console.WriteLine();
+Console.WriteLine("Ввод текста");
+
+Console.Write("Введите ваше имя: ");
+string enteredName = Console.ReadLine();
+
+Console.WriteLine("Введите название вашей группы");
+string enteredGroup = Console.ReadLine();
+
+Console.WriteLine($"Здравствуйте, {enteredName} из группы {enteredGroup}!");
